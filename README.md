@@ -336,20 +336,6 @@ This project was redesigned with a strong focus on modern SaaS design standards:
 
 ---
 
-## 📸 Screenshots
-
-> _Replace the placeholders below with actual screenshots of your running app._
-
-| Contact List | Add Contact |
-|---|---|
-| ![Contact List](https://via.placeholder.com/480x300?text=Contact+List) | ![Add Contact](https://via.placeholder.com/480x300?text=Add+Contact) |
-
-| Edit Contact | Contact Details |
-|---|---|
-| ![Edit Contact](https://via.placeholder.com/480x300?text=Edit+Contact) | ![Contact Details](https://via.placeholder.com/480x300?text=Contact+Details) |
-
----
-
 ## ⚙️ Available Scripts
 
 ### React App (`new-react/`)
