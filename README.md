@@ -86,30 +86,38 @@
 ## 📁 Project Structure
 
 ```
-contact-manager/
+CONTACT_APPLICATION/
 │
-├── 📂 public/
-│   └── index.html
+├── 📂 new-react/                        # ⚛️  React Frontend
+│   ├── 📂 public/
+│   │   └── index.html
+│   │
+│   ├── 📂 src/
+│   │   ├── 📂 api/
+│   │   │   └── contact.js               # Axios base instance (baseURL: localhost:3001)
+│   │   │
+│   │   ├── 📂 components/
+│   │   │   ├── Header.jsx               # Top navigation bar
+│   │   │   ├── ContactList.jsx          # Main list view with live search
+│   │   │   ├── ContactCard.jsx          # Individual contact card
+│   │   │   ├── ContactDetails.jsx       # Single contact detail page
+│   │   │   ├── AddContact.jsx           # Add new contact form
+│   │   │   └── EditContact.jsx          # Edit existing contact form
+│   │   │
+│   │   ├── 📂 images/
+│   │   │   └── contactImage.png
+│   │   │
+│   │   └── App.js                       # Root — state, routing, API calls
+│   │
+│   ├── package.json
+│   └── .gitignore
 │
-├── 📂 src/
-│   ├── 📂 api/
-│   │   └── contact.js          # Axios base instance
-│   │
-│   ├── 📂 components/
-│   │   ├── Header.jsx           # Top navigation bar
-│   │   ├── ContactList.jsx      # Main list view with search
-│   │   ├── ContactCard.jsx      # Individual contact row/card
-│   │   ├── ContactDetails.jsx   # Single contact detail page
-│   │   ├── AddContact.jsx       # Add new contact form
-│   │   └── EditContact.jsx      # Edit existing contact form
-│   │
-│   ├── 📂 images/
-│   │   └── contactImage.png
-│   │
-│   └── App.js                   # Root component, state & routing
+├── 📂 server-file/
+│   └── 📂 json-server/                  # 🗄️  Backend (JSON Server)
+│       ├── db.json                      # Contacts database (persisted data)
+│       ├── package.json
+│       └── package-lock.json
 │
-├── db.json                      # JSON Server database
-├── package.json
 └── README.md
 ```
 
@@ -129,21 +137,24 @@ Make sure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/contact-manager.git
-cd contact-manager
+git clone https://github.com/devukrishnank2025/CONTACT_APPLICATION.git
+cd CONTACT_APPLICATION
 ```
 
-### 2. Install Dependencies
+---
+
+### 2. Setup & Run the JSON Server (Backend)
+
+The backend lives in its own folder — `server-file/json-server/`.
 
 ```bash
+# Navigate to the JSON Server folder
+cd server-file/json-server
+
+# Install JSON Server dependencies
 npm install
-```
 
-### 3. Start JSON Server (Backend)
-
-Open a **new terminal** and run:
-
-```bash
+# Start the JSON Server
 npx json-server --watch db.json --port 3001
 ```
 
@@ -153,11 +164,22 @@ Your REST API will be live at:
 http://localhost:3001/contacts
 ```
 
-### 4. Start the React App (Frontend)
+> ✅ Keep this terminal running. JSON Server acts as your live backend.
 
-In your **original terminal**:
+---
+
+### 3. Setup & Run the React App (Frontend)
+
+Open a **new terminal** from the project root:
 
 ```bash
+# Navigate to the React app folder
+cd new-react
+
+# Install React dependencies
+npm install
+
+# Start the development server
 npm start
 ```
 
@@ -167,7 +189,7 @@ Open your browser and visit:
 http://localhost:3000
 ```
 
-> ⚠️ Make sure **both** the React app and JSON Server are running simultaneously.
+> ⚠️ **Both terminals must be running at the same time** — JSON Server on port `3001` and React on port `3000`.
 
 ---
 
@@ -182,24 +204,110 @@ The app communicates with JSON Server at `http://localhost:3001`.
 | `PUT` | `/contacts/:id` | Update a contact by ID |
 | `DELETE` | `/contacts/:id` | Delete a contact by ID |
 
-### Sample `db.json`
+### `db.json` — Your Live Database
+
+Located at `server-file/json-server/db.json`, this file is the single source of truth for all contact data. JSON Server watches it in real time — every `POST`, `PUT`, and `DELETE` request automatically updates this file.
 
 ```json
 {
   "contacts": [
     {
-      "id": "a1b2c3d4",
-      "name": "Jane Doe",
-      "email": "jane.doe@example.com"
+      "id": "id1",
+      "name": "Arjun Nair",
+      "email": "arjun1@gmail.com"
     },
     {
-      "id": "e5f6g7h8",
-      "name": "John Smith",
-      "email": "john.smith@example.com"
+      "id": "id2",
+      "name": "Rahul Kumar",
+      "email": "rahul2@gmail.com"
+    },
+    {
+      "id": "id3",
+      "name": "Anjali Menon",
+      "email": "anjali3@gmail.com"
+    },
+    {
+      "id": "id4",
+      "name": "Sneha R",
+      "email": "sneha4@gmail.com"
     }
   ]
 }
 ```
+
+---
+
+## 🗄️ JSON Server — Deep Dive
+
+JSON Server is the backbone of this app's backend. It turns the `db.json` file into a fully functional REST API with **zero configuration**.
+
+### What is JSON Server?
+
+> JSON Server gives you a complete fake REST API with no coding required — in less than 30 seconds.
+
+It's perfect for frontend development and prototyping. The app reads and writes all contact data through it, just like a real backend.
+
+### How it's wired up
+
+The Axios base instance in `src/api/contact.js` points to JSON Server:
+
+```javascript
+import axios from 'axios';
+
+export default axios.create({
+  baseURL: 'http://localhost:3001',
+});
+```
+
+Every API call in `App.js` (`GET`, `POST`, `PUT`, `DELETE`) flows through this instance.
+
+### Starting JSON Server
+
+```bash
+cd server-file/json-server
+npx json-server --watch db.json --port 3001
+```
+
+When running, you'll see:
+
+```
+\{^_^}/ hi!
+
+Loading db.json
+Done
+
+Resources
+http://localhost:3001/contacts
+
+Home
+http://localhost:3001
+
+Type s + enter at any time to create a snapshot of the database
+```
+
+### JSON Server Routes in this App
+
+| HTTP Method | URL | What happens in `db.json` |
+|---|---|---|
+| `GET` | `http://localhost:3001/contacts` | Returns the full contacts array |
+| `POST` | `http://localhost:3001/contacts` | Appends a new contact object |
+| `PUT` | `http://localhost:3001/contacts/:id` | Replaces the matching contact |
+| `DELETE` | `http://localhost:3001/contacts/:id` | Removes the matching contact |
+
+### Data Persistence
+
+Unlike `localStorage`, JSON Server writes changes **directly to `db.json` on disk**. This means your contacts survive browser refreshes, tab closes, and even app restarts — as long as JSON Server is running.
+
+### Running Both Servers Side-by-Side
+
+You need **two terminals open simultaneously**:
+
+| Terminal | Directory | Command | Port |
+|---|---|---|---|
+| Terminal 1 | `server-file/json-server` | `npx json-server --watch db.json --port 3001` | `3001` |
+| Terminal 2 | `new-react` | `npm start` | `3000` |
+
+> 💡 **Tip:** Use VS Code's split terminal (`Ctrl + Shift + 5`) to run both side by side.
 
 ---
 
@@ -244,12 +352,20 @@ This project was redesigned with a strong focus on modern SaaS design standards:
 
 ## ⚙️ Available Scripts
 
+### React App (`new-react/`)
+
 | Script | Description |
 |---|---|
-| `npm start` | Runs the app in development mode |
-| `npm run build` | Builds the app for production |
-| `npm test` | Launches the test runner |
-| `npx json-server --watch db.json --port 3001` | Starts the JSON Server backend |
+| `npm start` | Runs the React app in development mode at `localhost:3000` |
+| `npm run build` | Builds the app for production into the `build/` folder |
+| `npm test` | Launches the test runner in interactive watch mode |
+
+### JSON Server (`server-file/json-server/`)
+
+| Script | Description |
+|---|---|
+| `npx json-server --watch db.json --port 3001` | Starts the REST API at `localhost:3001` |
+| `npx json-server --watch db.json --port 3001 --delay 500` | Starts with artificial delay (simulates real network latency) |
 
 ---
 

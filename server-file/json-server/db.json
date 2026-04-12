@@ -1,0 +1,505 @@
+{
+  "contacts": [
+    {
+      "id": "id1",
+      "name": "Arjun Nair",
+      "email": "arjun1@gmail.com"
+    },
+    {
+      "id": "id2",
+      "name": "Rahul Kumar",
+      "email": "rahul2@gmail.com"
+    },
+    {
+      "id": "id3",
+      "name": "Anjali Menon",
+      "email": "anjali3@gmail.com"
+    },
+    {
+      "id": "id4",
+      "name": "Sneha R",
+      "email": "sneha4@gmail.com"
+    },
+    {
+      "id": "id5",
+      "name": "Vishnu P",
+      "email": "vishnu5@gmail.com"
+    },
+    {
+      "id": "id6",
+      "name": "Akash S",
+      "email": "akash6@gmail.com"
+    },
+    {
+      "id": "id7",
+      "name": "Meera N",
+      "email": "meera7@gmail.com"
+    },
+    {
+      "id": "id8",
+      "name": "Kiran Das",
+      "email": "kiran8@gmail.com"
+    },
+    {
+      "id": "id9",
+      "name": "Deepak R",
+      "email": "deepak9@gmail.com"
+    },
+    {
+      "id": "id10",
+      "name": "Neha Thomas",
+      "email": "neha10@gmail.com"
+    },
+    {
+      "id": "id11",
+      "name": "Akhil S",
+      "email": "akhil11@gmail.com"
+    },
+    {
+      "id": "id12",
+      "name": "Sanjay K",
+      "email": "sanjay12@gmail.com"
+    },
+    {
+      "id": "id13",
+      "name": "Riya P",
+      "email": "riya13@gmail.com"
+    },
+    {
+      "id": "id14",
+      "name": "Nithin V",
+      "email": "nithin14@gmail.com"
+    },
+    {
+      "id": "id15",
+      "name": "Anoop T",
+      "email": "anoop15@gmail.com"
+    },
+    {
+      "id": "id16",
+      "name": "Fathima A",
+      "email": "fathima16@gmail.com"
+    },
+    {
+      "id": "id17",
+      "name": "John Mathew",
+      "email": "john17@gmail.com"
+    },
+    {
+      "id": "id18",
+      "name": "Sreya S",
+      "email": "sreya18@gmail.com"
+    },
+    {
+      "id": "id20",
+      "name": "Manu P",
+      "email": "manu20@gmail.com"
+    },
+    {
+      "id": "id21",
+      "name": "Ajith K",
+      "email": "ajith21@gmail.com"
+    },
+    {
+      "id": "id22",
+      "name": "Reshma V",
+      "email": "reshma22@gmail.com"
+    },
+    {
+      "id": "id23",
+      "name": "Suresh B",
+      "email": "suresh23@gmail.com"
+    },
+    {
+      "id": "id24",
+      "name": "Anu Mol",
+      "email": "anu24@gmail.com"
+    },
+    {
+      "id": "id25",
+      "name": "Rohit M",
+      "email": "rohit25@gmail.com"
+    },
+    {
+      "id": "id26",
+      "name": "Varsha N",
+      "email": "varsha26@gmail.com"
+    },
+    {
+      "id": "id27",
+      "name": "Biju C",
+      "email": "biju27@gmail.com"
+    },
+    {
+      "id": "id28",
+      "name": "Karthik S",
+      "email": "karthik28@gmail.com"
+    },
+    {
+      "id": "id29",
+      "name": "Nisha P",
+      "email": "nisha29@gmail.com"
+    },
+    {
+      "id": "id30",
+      "name": "Shyam R",
+      "email": "shyam30@gmail.com"
+    },
+    {
+      "id": "id31",
+      "name": "Hari Krishnan",
+      "email": "hari31@gmail.com"
+    },
+    {
+      "id": "id32",
+      "name": "Sandeep V",
+      "email": "sandeep32@gmail.com"
+    },
+    {
+      "id": "id33",
+      "name": "Gokul P",
+      "email": "gokul33@gmail.com"
+    },
+    {
+      "id": "id34",
+      "name": "Divya S",
+      "email": "divya34@gmail.com"
+    },
+    {
+      "id": "id35",
+      "name": "Abin T",
+      "email": "abin35@gmail.com"
+    },
+    {
+      "id": "id36",
+      "name": "Firoz K",
+      "email": "firoz36@gmail.com"
+    },
+    {
+      "id": "id37",
+      "name": "Liya M",
+      "email": "liya37@gmail.com"
+    },
+    {
+      "id": "id38",
+      "name": "Noel P",
+      "email": "noel38@gmail.com"
+    },
+    {
+      "id": "id39",
+      "name": "Tony J",
+      "email": "tony39@gmail.com"
+    },
+    {
+      "id": "id40",
+      "name": "Angel R",
+      "email": "angel40@gmail.com"
+    },
+    {
+      "id": "id41",
+      "name": "Christy S",
+      "email": "christy41@gmail.com"
+    },
+    {
+      "id": "id42",
+      "name": "Kevin P",
+      "email": "kevin42@gmail.com"
+    },
+    {
+      "id": "id43",
+      "name": "Asha K",
+      "email": "asha43@gmail.com"
+    },
+    {
+      "id": "id44",
+      "name": "Ramesh B",
+      "email": "ramesh44@gmail.com"
+    },
+    {
+      "id": "id45",
+      "name": "Mini T",
+      "email": "mini45@gmail.com"
+    },
+    {
+      "id": "id46",
+      "name": "Sajith V",
+      "email": "sajith46@gmail.com"
+    },
+    {
+      "id": "id47",
+      "name": "Deepa R",
+      "email": "deepa47@gmail.com"
+    },
+    {
+      "id": "id48",
+      "name": "Anoop K",
+      "email": "anoop48@gmail.com"
+    },
+    {
+      "id": "id49",
+      "name": "Sini P",
+      "email": "sini49@gmail.com"
+    },
+    {
+      "id": "id50",
+      "name": "Jithin M",
+      "email": "jithin50@gmail.com"
+    },
+    {
+      "id": "id51",
+      "name": "Rakhi S",
+      "email": "rakhi51@gmail.com"
+    },
+    {
+      "id": "id52",
+      "name": "Basil T",
+      "email": "basil52@gmail.com"
+    },
+    {
+      "id": "id53",
+      "name": "Naveen K",
+      "email": "naveen53@gmail.com"
+    },
+    {
+      "id": "id54",
+      "name": "Anwar P",
+      "email": "anwar54@gmail.com"
+    },
+    {
+      "id": "id55",
+      "name": "Salman R",
+      "email": "salman55@gmail.com"
+    },
+    {
+      "id": "id56",
+      "name": "Hiba M",
+      "email": "hiba56@gmail.com"
+    },
+    {
+      "id": "id57",
+      "name": "Zain K",
+      "email": "zain57@gmail.com"
+    },
+    {
+      "id": "id58",
+      "name": "Faizal T",
+      "email": "faizal58@gmail.com"
+    },
+    {
+      "id": "id59",
+      "name": "Rashid V",
+      "email": "rashid59@gmail.com"
+    },
+    {
+      "id": "id60",
+      "name": "Sameera P",
+      "email": "sameera60@gmail.com"
+    },
+    {
+      "id": "id61",
+      "name": "Nikhil R",
+      "email": "nikhil61@gmail.com"
+    },
+    {
+      "id": "id62",
+      "name": "Anand S",
+      "email": "anand62@gmail.com"
+    },
+    {
+      "id": "id63",
+      "name": "Lekshmi T",
+      "email": "lekshmi63@gmail.com"
+    },
+    {
+      "id": "id64",
+      "name": "Rajeev K",
+      "email": "rajeev64@gmail.com"
+    },
+    {
+      "id": "id65",
+      "name": "Bindu P",
+      "email": "bindu65@gmail.com"
+    },
+    {
+      "id": "id66",
+      "name": "Umesh R",
+      "email": "umesh66@gmail.com"
+    },
+    {
+      "id": "id67",
+      "name": "Suma V",
+      "email": "suma67@gmail.com"
+    },
+    {
+      "id": "id68",
+      "name": "Arathi M",
+      "email": "arathi68@gmail.com"
+    },
+    {
+      "id": "id69",
+      "name": "Jaya K",
+      "email": "jaya69@gmail.com"
+    },
+    {
+      "id": "id70",
+      "name": "Pradeep S",
+      "email": "pradeep70@gmail.com"
+    },
+    {
+      "id": "id71",
+      "name": "Maya R",
+      "email": "maya71@gmail.com"
+    },
+    {
+      "id": "id72",
+      "name": "Sarath P",
+      "email": "sarath72@gmail.com"
+    },
+    {
+      "id": "id73",
+      "name": "Deepak K",
+      "email": "deepak73@gmail.com"
+    },
+    {
+      "id": "id74",
+      "name": "Greeshma V",
+      "email": "greeshma74@gmail.com"
+    },
+    {
+      "id": "id75",
+      "name": "Arun S",
+      "email": "arun75@gmail.com"
+    },
+    {
+      "id": "id76",
+      "name": "Vineeth R",
+      "email": "vineeth76@gmail.com"
+    },
+    {
+      "id": "id77",
+      "name": "Anitha P",
+      "email": "anitha77@gmail.com"
+    },
+    {
+      "id": "id78",
+      "name": "Bobby K",
+      "email": "bobby78@gmail.com"
+    },
+    {
+      "id": "id79",
+      "name": "George M",
+      "email": "george79@gmail.com"
+    },
+    {
+      "id": "id80",
+      "name": "Linto T",
+      "email": "linto80@gmail.com"
+    },
+    {
+      "id": "id81",
+      "name": "Shiju R",
+      "email": "shiju81@gmail.com"
+    },
+    {
+      "id": "id82",
+      "name": "Rony K",
+      "email": "rony82@gmail.com"
+    },
+    {
+      "id": "id83",
+      "name": "Sibi P",
+      "email": "sibi83@gmail.com"
+    },
+    {
+      "id": "id84",
+      "name": "Nixon V",
+      "email": "nixon84@gmail.com"
+    },
+    {
+      "id": "id85",
+      "name": "Albin M",
+      "email": "albin85@gmail.com"
+    },
+    {
+      "id": "id86",
+      "name": "Jomon T",
+      "email": "jomon86@gmail.com"
+    },
+    {
+      "id": "id87",
+      "name": "Rintu K",
+      "email": "rintu87@gmail.com"
+    },
+    {
+      "id": "id88",
+      "name": "Afsal P",
+      "email": "afsal88@gmail.com"
+    },
+    {
+      "id": "id89",
+      "name": "Nihal R",
+      "email": "nihal89@gmail.com"
+    },
+    {
+      "id": "id90",
+      "name": "Shahid V",
+      "email": "shahid90@gmail.com"
+    },
+    {
+      "id": "id91",
+      "name": "Rizwan K",
+      "email": "rizwan91@gmail.com"
+    },
+    {
+      "id": "id92",
+      "name": "Shamil P",
+      "email": "shamil92@gmail.com"
+    },
+    {
+      "id": "id93",
+      "name": "Yaseen R",
+      "email": "yaseen93@gmail.com"
+    },
+    {
+      "id": "id94",
+      "name": "Nizar V",
+      "email": "nizar94@gmail.com"
+    },
+    {
+      "id": "id95",
+      "name": "Shafeeq K",
+      "email": "shafeeq95@gmail.com"
+    },
+    {
+      "id": "id96",
+      "name": "Faisal P",
+      "email": "faisal96@gmail.com"
+    },
+    {
+      "id": "id97",
+      "name": "Nasir R",
+      "email": "nasir97@gmail.com"
+    },
+    {
+      "id": "id98",
+      "name": "Jabir V",
+      "email": "jabir98@gmail.com"
+    },
+    {
+      "id": "id99",
+      "name": "Hashim K",
+      "email": "hashim99@gmail.com"
+    },
+    {
+      "id": "id100",
+      "name": "Shabeer P",
+      "email": "shabeer100@gmail.com"
+    },
+    {
+      "id": "aKiJnlvRKUg",
+      "name": "dek",
+      "email": "devukrishnan228@gmail.com"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
